@@ -1,0 +1,43 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.coverage
+build/
+dist/
+.venv/
+release/
+
+# BEGIN portable source tracking boundary
+/*
+!/.gitattributes
+!/.gitignore
+!/CHANGELOG.md
+!/LICENSE
+!/PERSONAL_CONFIGURATION.md
+!/README.md
+!/pyproject.toml
+!/release-baseline.json
+!/src/
+!/scripts/
+!/docs/
+!/examples/
+!/tests/
+# Local records and runtime/cache state remain on disk.
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.venv/
+dist/
+build/
+.proof-engine/
+.paper-infrastructure/
+*.private.*
+.env
+.env.*
+*.key
+credentials/
+profiles/
+sessions/
+# END portable source tracking boundary

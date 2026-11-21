@@ -1,0 +1,34 @@
+[build-system]
+requires = ["hatchling>=1.25"]
+build-backend = "hatchling.build"
+
+[project]
+name = "proof-engine-infrastructure"
+version = "2.6.1"
+description = "Proof Engine Infrastructure with configurable local integration and auditable evidence"
+readme = "README.md"
+license = "MIT"
+requires-python = ">=3.10"
+authors = [{ name = "crabsatellite" }]
+classifiers = [
+  "Development Status :: 5 - Production/Stable",
+  "Environment :: Console",
+  "Programming Language :: Python :: 3",
+  "Topic :: Scientific/Engineering :: Mathematics",
+]
+dependencies = []
+
+[project.optional-dependencies]
+build = ["build>=1", "tomli>=2; python_version < '3.11'"]
+
+[project.scripts]
+proof-engine = "proof_engine.cli:main"
+proof-engine-config = "proof_engine.personal_config:main"
+proof-engine-install = "proof_engine.install_cli:main"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/proof_engine"]
+
+[tool.hatch.build.targets.sdist]
+only-include = ["src", "scripts", "docs", "tests", "examples/minimal/README.md", "README.md", "CHANGELOG.md", "LICENSE", "PERSONAL_CONFIGURATION.md", "pyproject.toml", "release-baseline.json"]
+exclude = ["**/__pycache__/**", "**/.proof-engine/**", "**/*.pyc"]
