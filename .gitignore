@@ -16,6 +16,7 @@ release/
 !/LICENSE
 !/PERSONAL_CONFIGURATION.md
 !/README.md
+!/AGENTS.md
 !/pyproject.toml
 !/release-baseline.json
 !/src/
