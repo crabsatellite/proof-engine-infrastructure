@@ -4,7 +4,7 @@ Current release: `v2.6.1`. Proof Engine framework generation 1.0.
 
 Use Infrastructure when a mathematical claim depends on several proofs, checks, or alternative routes. It tracks exactly what each item proves and which conclusions need rechecking when an input changes. It is a replaceable proof-development component that [Research](https://github.com/crabsatellite/proof-engine-research) can use when dependencies become hard to track.
 
-New to the full workflow? Start with the [Proof Engine first-project guide](https://github.com/crabsatellite/proof-engine-research#new-to-proof-engine).
+New to the full workflow? Start with the [Proof Engine first-project guide](https://github.com/crabsatellite/proof-engine-research#new-to-proof-engine). Resume an existing graph or proof project with its current evidence and settings. [Entry points and handoffs](https://github.com/crabsatellite/proof-engine-research/blob/main/skills/proof-engine-research/references/entry-points.md)
 
 ## Start with a claim and its evidence
 
