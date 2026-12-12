@@ -3,11 +3,11 @@
   "version": "2.6.1",
   "license": "MIT",
   "files": {
-    ".gitignore": "6f117291a8647e2777453b02a6f20223e5daa3fd54b49ef7277078986a4dbb86",
+    ".gitignore": "fa88642c757d648a632b72ef710b8b268933f9458ba18c2a77b091587864ee1c",
     "CHANGELOG.md": "f1e0c527df7720c3d96b6a02aa4cf99a622f58c63777b4ceb96bf5132f72396a",
     "LICENSE": "b7e07a9b6e3da2a24b6411b1db31aa5d222fe40b4027544d2e81086b797472d6",
     "PERSONAL_CONFIGURATION.md": "d65cc5d10a354974ea600d50b7d2559f3adb94588f6e8285f72cb676759d7943",
-    "README.md": "6ed7390742aadd54acfda5271e94dce8bcb4918678e382b54e38ba32b08e7b22",
+    "README.md": "0a74c626d0c74574f593bff4d71d456c9bed90e2ac5c9d95cca8542f1fd5a1c0",
     "docs/lean-gate-manifest.md": "8764f68fcbd3e31b41eeb9dc1f90b22d64f5fcafbb7a49ae4f3205bc58ad3514",
     "docs/operations.md": "24c87f68611804ddf35d70a51c483caa61ead9da2a16ce68e4985e1ee772c278",
     "docs/project-format.md": "d74a6a454f1002e5affd8e8ec0788ac5f9dde1c75300bde5e9f96dcf85a12020",

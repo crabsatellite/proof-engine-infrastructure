@@ -4,32 +4,41 @@
 
 Track which claims depend on which evidence.
 
-[Research 2.0](https://github.com/crabsatellite/proof-engine-research) · **Infrastructure 1.0** · [Paper Infrastructure](https://github.com/crabsatellite/paper-infrastructure-public) · [Understanding 3.0](https://github.com/crabsatellite/proof-engine-understanding) · [Showcase 4.0](https://github.com/crabsatellite/proof-engine-showcase)
+[Research 2.0](https://github.com/crabsatellite/proof-engine-research) · **Infrastructure 1.0** · [Understanding 3.0](https://github.com/crabsatellite/proof-engine-understanding) · [Showcase 4.0](https://github.com/crabsatellite/proof-engine-showcase)
 
 [Start here](#start-with-a-claim-and-its-evidence) · [First project](https://github.com/crabsatellite/proof-engine-research/blob/main/skills/proof-engine-research/references/first-project.md) · [Resume existing work](https://github.com/crabsatellite/proof-engine-research/blob/main/skills/proof-engine-research/references/entry-points.md)
 
 ## How the tools fit together
 
-Start here with an existing proof or a claim that has several dependencies. Return any open steps to Research. A simple proof can go straight to manuscript review.
+Bring a claim or proof directly to Infrastructure. If you want to find a problem or develop an argument, start with Research. When a claim changes, check which conclusions still hold and send unresolved steps back to Research.
 
 ```mermaid
 flowchart TD
-    R["Research 2.0<br/>Investigate a question"]
-    R -. "Optional" .-> I["Infrastructure 1.0<br/>Track dependencies"]
-    R --> P["Paper Infrastructure<br/>Match paper and proof"]
-    I --> P
-    P -->|"Human review"| U["Understanding 3.0<br/>Explain and apply it"]
-    U -->|"Proof gap"| R
+    T(["I have a topic"]) --> R["Research 2.0<br/>Propose a new question"]
+    Q(["I have a question"]) --> W["Work on the question"]
+    O(["I want an open problem"]) --> R2["Research 2.0<br/>Search public problems"]
+    R --> W
+    R2 --> W
+    W --> D["Research 2.0<br/>Develop a solution"]
+    W --> I["Infrastructure 1.0<br/>Check a claim or proof"]
+    D -. "Optional" .-> I
+    D --> E["Result and evidence"]
+    I --> E
+    B(["I already have a result"]) --> E
+    E -->|"Verified draft and proof"| U["Understanding 3.0<br/>Explain and apply it"]
+    E -->|"Result with a source"| S["Showcase 4.0<br/>Teach a new reader"]
+    U -->|"Proof gap"| D
     U -->|"Try again"| U
-    U --> S["Showcase 4.0<br/>Teach a new reader"]
+    U --> S
     S --> A(["A reader tries the idea"])
-    A -->|"Needs clarification"| S
-    A -->|"New question"| R
+    A -->|"Revise"| S
+    A -->|"New question"| W
+    A -->|"New topic"| R
     classDef here fill:#115e59,stroke:#2dd4bf,stroke-width:3px,color:#ffffff
     class I here
 ```
 
-The numbers mark generations of Proof Engine. For a first project, begin with Research. If you already have a proof, draft or teaching example, start where it fits.
+Research can propose questions, find public problems or develop solutions. The highlighted box shows where this repository fits.
 
 Current release: `v2.6.1`. Proof Engine framework generation 1.0.
 
@@ -56,6 +65,6 @@ An empty project should report `OPEN`. This verifies the setup. For real work, r
 
 ## Handoff
 
-Return the exact claim, assumptions, proved scope, evidence and open obligations. [Paper Infrastructure](https://github.com/crabsatellite/paper-infrastructure-public) supports the draft-to-Lean correspondence and verification check for an Understanding handoff. Enter [Understanding 3.0](https://github.com/crabsatellite/proof-engine-understanding) with both a manuscript draft and a current Lean Kernel-Only proof of the claims being taught.
+Return the exact claim, assumptions, proved scope, evidence and open obligations. Before handing off a result, compare the draft to the exact Lean declarations and verify the signed receipt for the same revision. Enter [Understanding 3.0](https://github.com/crabsatellite/proof-engine-understanding) with both a manuscript draft and a current Lean Kernel-Only proof of the claims being taught.
 
 For operations and troubleshooting, see the [runtime reference](docs/runtime-reference.md), [project format](docs/project-format.md), and [optional local configuration](PERSONAL_CONFIGURATION.md).

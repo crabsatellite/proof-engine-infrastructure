@@ -33,7 +33,7 @@ __pycache__/
 dist/
 build/
 .proof-engine/
-.paper-infrastructure/
+.paper-*/
 *.private.*
 .env
 .env.*
