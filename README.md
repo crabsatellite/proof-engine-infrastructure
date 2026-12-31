@@ -68,3 +68,11 @@ An empty project should report `OPEN`. This verifies the setup. For real work, r
 Return the exact claim, assumptions, proved scope, evidence and open obligations. Before handing off a result, compare the draft to the exact Lean declarations and verify the signed receipt for the same revision. Enter [Understanding 3.0](https://github.com/crabsatellite/proof-engine-understanding) with both a manuscript draft and a current Lean Kernel-Only proof of the claims being taught.
 
 For operations and troubleshooting, see the [runtime reference](docs/runtime-reference.md), [project format](docs/project-format.md), and [optional local configuration](PERSONAL_CONFIGURATION.md).
+
+## Research and citation
+
+For the rules governing joint premises, alternative proofs and corrections, see [Proof Engine Infrastructure](https://doi.org/10.2139/ssrn.7237460). The [Lean proofs of the graph properties](https://github.com/CrabResearch/proof-engine-infrastructure-lean4/tree/1ae9c5d58b662e8e601951acf5cdbc609f89b03b) concern the mathematical model. To reproduce a software run, also record the inputs and configuration used here.
+
+[The Proof Engine Programme](https://doi.org/10.2139/ssrn.7433118) describes the research goals. [Explore all four tools](https://crabresearch.com/research/proof-engine) to choose a starting point.
+
+For this software, cite [Proof Engine Infrastructure v2.6.1](https://github.com/crabsatellite/proof-engine-infrastructure/releases/tag/v2.6.1). The number 1.0 identifies this activity within Proof Engine. The tag identifies the source code.
