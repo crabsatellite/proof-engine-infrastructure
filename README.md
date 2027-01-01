@@ -23,9 +23,13 @@ flowchart TD
     W --> I["Infrastructure 1.0<br/>Check a claim or proof"]
     D -. "Optional" .-> I
     D --> E["Result and evidence"]
+    E --> P["Review the manuscript and challenge its claims"]
+    P -->|"Repair a gap"| D
+    P -->|"Complete written argument"| V["Reviewed preprint"]
+    P -->|"Verify exact statements"| K["Matching Lean proof and receipt"]
     I --> E
     B(["I already have a result"]) --> E
-    E -->|"Verified draft and proof"| U["Understanding 3.0<br/>Explain and apply it"]
+    K -->|"Verified draft and proof"| U["Understanding 3.0<br/>Explain and apply it"]
     E -->|"Result with a source"| S["Showcase 4.0<br/>Teach a new reader"]
     U -->|"Proof gap"| D
     U -->|"Try again"| U
@@ -46,7 +50,7 @@ Current release: `v2.6.2`. Proof Engine framework generation 1.0.
 
 [Open the Benzel walkthrough](docs/benzel.md) or [download the offline reader](https://github.com/crabsatellite/proof-engine-infrastructure/releases/download/v2.6.2/Benzel.html). Browse all seven tilings of the first board. Step through five historical checks, then switch to the reconstructed argument and remove the walk count. See exactly which conclusions lose support.
 
-From the source checkout run `python scripts/replay_benzel.py --html Benzel.html`. The script checks the graph and finite examples offline. The article [What a Proof Lets a Paper Say](https://doi.org/10.5281/zenodo.25868672) explains how to review the claim a reader will use.
+From the source checkout run `python scripts/replay_benzel.py --html Benzel.html`. The script checks the graph and finite examples offline. [Try the interactive version online](https://crabresearch.com/benzel). The article [What a Proof Lets a Paper Say](https://doi.org/10.5281/zenodo.25868672) explains how to review the claim a reader will use.
 
 ## Start with a claim and its evidence
 
