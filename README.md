@@ -40,7 +40,13 @@ flowchart TD
 
 Research can propose questions, find public problems or develop solutions. The highlighted box shows where this repository fits.
 
-Current release: `v2.6.1`. Proof Engine framework generation 1.0.
+Current release: `v2.6.2`. Proof Engine framework generation 1.0.
+
+## Follow a proof from a tiling to a formula
+
+[Open the Benzel walkthrough](docs/benzel.md) or [download the offline reader](https://github.com/crabsatellite/proof-engine-infrastructure/releases/download/v2.6.2/Benzel.html). Browse all seven tilings of the first board. Step through five historical checks, then switch to the reconstructed argument and remove the walk count. See exactly which conclusions lose support.
+
+From the source checkout run `python scripts/replay_benzel.py --html Benzel.html`. The script checks the graph and finite examples offline. The article [What a Proof Lets a Paper Say](https://doi.org/10.5281/zenodo.25868672) explains how to review the claim a reader will use.
 
 ## Start with a claim and its evidence
 
@@ -75,4 +81,4 @@ For the rules governing joint premises, alternative proofs and corrections, see 
 
 [The Proof Engine Programme](https://doi.org/10.2139/ssrn.7433118) describes the research goals. [Explore all four tools](https://crabresearch.com/research/proof-engine) to choose a starting point.
 
-For this software, cite [Proof Engine Infrastructure v2.6.1](https://github.com/crabsatellite/proof-engine-infrastructure/releases/tag/v2.6.1). The number 1.0 identifies this activity within Proof Engine. The tag identifies the source code.
+For this software, cite [Proof Engine Infrastructure v2.6.2](https://github.com/crabsatellite/proof-engine-infrastructure/releases/tag/v2.6.2). The number 1.0 identifies this activity within Proof Engine. The tag identifies the source code.

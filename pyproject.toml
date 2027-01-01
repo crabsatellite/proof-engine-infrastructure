@@ -4,7 +4,7 @@ build-backend = "hatchling.build"
 
 [project]
 name = "proof-engine-infrastructure"
-version = "2.6.1"
+version = "2.6.2"
 description = "Proof Engine Infrastructure with configurable local integration and auditable evidence"
 readme = "README.md"
 license = "MIT"

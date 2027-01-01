@@ -20,6 +20,7 @@ REPO = Path(__file__).resolve().parents[1]
 BASELINE = REPO / "release-baseline.json"
 
 CORE_TESTS = [
+    "tests.test_benzel_replay",
     "tests.test_analytic_integrity",
     "tests.test_model",
     "tests.test_build_resources",
